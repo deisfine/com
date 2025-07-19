@@ -1,4 +1,4 @@
-# porfolio-repo
+# deis
 
 ## Project setup
 ```
