@@ -29,7 +29,7 @@ const props = defineProps<{
         <d-button
           label="Contact Me"
           left-icon="Contact"
-          @click=" 
+          @click="
             () => {
               console.log('click');
             }
